@@ -25,11 +25,11 @@
 
 AI 工作分支用短横线分隔各部分。关联 Issue #123 时可用 `ai-codex-123-email-login`，没有 Issue 时可用 `ai-codex-email-login`。详见[分支规则](.agents/references/ai-agent-branch.md)。
 
-[提交规范](.agents/references/commit-convention.md)提供两种格式。默认使用旧版，项目采用 V2.0 时按对应规则关联 Issue。
+[提交规范](.agents/references/commit-convention.md)提供两种风格。默认使用方括号风格，项目有明确要求时遵循项目规范。
 
-| 格式 | 示例 |
+| 风格 | 示例 |
 | --- | --- |
-| 旧版 | `[feat] #123 支持邮箱登录` |
-| V2.0 | `feat(auth): #123 支持邮箱登录` |
+| 方括号风格 | `[feat] #123 支持邮箱登录` |
+| 约定式风格 | `feat(auth): #123 支持邮箱登录` |
 
 项目已有明确约定时，以项目规则、Git Hook 和分支保护为准。更多细节见[参考文档](.agents/references/)。

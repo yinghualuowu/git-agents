@@ -1,6 +1,6 @@
 ---
 name: git-commit
-description: 用户要求生成提交信息、检查待提交改动或执行 Git 提交时使用，支持旧版、GitHub Issue V2.0 和 AI Trailer。
+description: 用户要求生成提交信息、检查待提交改动或执行 Git 提交时使用，支持方括号风格和约定式风格，按需添加 AI Trailer。
 ---
 
 # git-commit
