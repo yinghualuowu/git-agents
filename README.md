@@ -21,6 +21,10 @@
 | [git-merge-request](.agents/skills/git-merge-request/SKILL.md) | 起草、创建或审查 GitHub PR |
 | [git-workflow](.agents/skills/git-workflow/SKILL.md) | 协调跨分支开发、版本发布和回滚 |
 
+## 代码修改与交付
+
+[全局规则](AGENTS.md)要求助手先查看同模块的写法和已有功能，优先复用，其次扩展，最后才新增实现。每轮优化都要清理本次尝试留下的无效改动，并保留用户已有工作。即使不提交，也要复核差异、关键中文注释和验证结果。
+
 ## 默认约定
 
 AI 工作分支用短横线分隔各部分。关联 Issue #123 时可用 `ai-codex-123-email-login`，没有 Issue 时可用 `ai-codex-email-login`。详见[分支规则](.agents/references/ai-agent-branch.md)。
