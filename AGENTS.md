@@ -6,10 +6,10 @@
 按任务读取 .agents/skills/ 下相应目录的 SKILL.md：
 - 判断或创建 AI 工作分支用 ai-agent-branch。
 - 准备提交说明或提交用 git-commit。
-- 起草、创建或审查 GitHub PR 用 git-merge-request。
+- 起草、创建或审查 GitHub PR 或 GitLab MR 用 git-merge-request。
 - 跨阶段开发、版本发布和回滚用 git-workflow。
 
-默认只准备方案。提交、推送、发布评论、创建 PR、合并、打标签和发布各自需要用户明确授权。提交技能绝不推送。历史操作先读 .agents/references/git-governance.md。结束时报告实际改动、验证结果和未执行事项。
+默认只准备方案。提交、推送、发布评论、创建 PR/MR、合并、打标签和发布各自需要用户明确授权。提交技能绝不推送。历史操作先读 .agents/references/git-governance.md。结束时报告实际改动、验证结果和未执行事项。
 
 ## 代码风格、复用与清理
 

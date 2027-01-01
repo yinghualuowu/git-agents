@@ -18,7 +18,7 @@
 | --- | --- |
 | [ai-agent-branch](.agents/skills/ai-agent-branch/SKILL.md) | 选择父分支，检查命名冲突，创建或切换工作分支 |
 | [git-commit](.agents/skills/git-commit/SKILL.md) | 核对暂存内容，生成提交说明，判断是否需要标注 AI 贡献 |
-| [git-merge-request](.agents/skills/git-merge-request/SKILL.md) | 起草、创建或审查 GitHub PR |
+| [git-merge-request](.agents/skills/git-merge-request/SKILL.md) | 起草、创建或审查 GitHub PR 或 GitLab MR |
 | [git-workflow](.agents/skills/git-workflow/SKILL.md) | 协调跨分支开发、版本发布和回滚 |
 
 ## 代码修改与交付
